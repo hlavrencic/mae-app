@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-03T00:51",
+      "version": "1.26.0",
+      "title": "Mi crédito - Monitoreo y consumo",
+      "description": "Nueva pantalla «Mi crédito» en el menú lateral que muestra tu saldo disponible e historial de cada test que realizaste con la fecha, nombre y créditos consumidos. Los tests descuentan su costo al entregar el resultado. Antes de procesar un test, el sistema verifica que tu plan lo incluya y que tengas crédito suficiente; si falta, recibís un aviso claro con acceso directo a ver tu crédito y planes disponibles."
+    },
+    {
       "date": "2026-11-23T16:10",
       "version": "1.25.0",
       "title": "Costo de créditos visible en cada test",
