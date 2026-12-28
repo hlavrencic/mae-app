@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-D9p77yxo.js";var t=e();function n({message:e,onRetry:n,retryLabel:r=`Reintentar`}){return(0,t.jsxs)(`div`,{className:`error-state`,role:`alert`,children:[(0,t.jsx)(`p`,{className:`error-state-message`,children:e}),n&&(0,t.jsx)(`button`,{type:`button`,className:`error-state-retry`,onClick:n,children:r})]})}export{n as t};
